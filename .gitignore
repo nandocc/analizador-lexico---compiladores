@@ -1,0 +1,10 @@
+# archivos generados por flex y gcc
+lex.yy.c
+analizador.exe
+
+# carpeta de salida temporal
+output/
+
+# archivos de python
+__pycache__/
+*.pyc
