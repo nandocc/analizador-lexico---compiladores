@@ -1,9 +1,15 @@
-# archivos generados por flex y gcc
+# archivos generados por flex y bison
 lex.yy.c
-analizador.exe
+lexico_sint.c
+sintaxis.tab.c
+sintaxis.tab.h
 
-# carpeta de salida temporal
-output/
+# ejecutables intermedios (se regeneran con compilar.bat)
+analizador.exe
+analizador_sint.exe
+
+# archivos temporales dentro de output
+output/*.txt
 
 # archivos de python
 __pycache__/
